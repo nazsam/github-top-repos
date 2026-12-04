@@ -6,109 +6,109 @@ title: Top Rust Repositories
 
 The most-starred repositories whose primary language is Rust.
 
-*Last updated: 2026-12-03 05:56 UTC*
+*Last updated: 2026-12-04 06:36 UTC*
 
 [Back to all rankings](../index.html)
 
 | Rank | Project | Stars | Forks | Language |
 |---:|---|---:|---:|---|
-| 1 | [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code)<br><sub>An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human i...</sub> | 194,677 | 106,929 | Rust |
-| 2 | [farion1231/cc-switch](https://github.com/farion1231/cc-switch)<br><sub>A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only offici...</sub> | 158,832 | 10,373 | Rust |
-| 3 | [openai/codex](https://github.com/openai/codex)<br><sub>Lightweight coding agent that runs in your terminal</sub> | 137,155 | 21,722 | Rust |
-| 4 | [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk)<br><sub>An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.</sub> | 132,881 | 21,623 | Rust |
-| 5 | [rust-lang/rust](https://github.com/rust-lang/rust)<br><sub>Empowering everyone to build reliable and efficient software.</sub> | 122,549 | 16,621 | Rust |
-| 6 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable)<br><sub>The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI s...</sub> | 121,085 | 7,304 | Rust |
-| 7 | [tauri-apps/tauri](https://github.com/tauri-apps/tauri)<br><sub>Build smaller, faster, and more secure desktop and mobile applications with a web frontend.</sub> | 113,480 | 4,258 | Rust |
-| 8 | [denoland/deno](https://github.com/denoland/deno)<br><sub>A modern runtime for JavaScript and TypeScript.</sub> | 109,119 | 6,697 | Rust |
-| 9 | [ruvnet/RuView](https://github.com/ruvnet/RuView)<br><sub>π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detect...</sub> | 105,920 | 13,849 | Rust |
-| 10 | [oven-sh/bun](https://github.com/oven-sh/bun)<br><sub>Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one</sub> | 97,191 | 5,234 | Rust |
-| 11 | [zed-industries/zed](https://github.com/zed-industries/zed)<br><sub>Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-...</sub> | 96,260 | 11,970 | Rust |
-| 12 | [astral-sh/uv](https://github.com/astral-sh/uv)<br><sub>An extremely fast Python package and project manager, written in Rust.</sub> | 92,914 | 4,015 | Rust |
-| 13 | [rtk-ai/rtk](https://github.com/rtk-ai/rtk)<br><sub>CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies</sub> | 88,617 | 5,717 | Rust |
-| 14 | [storytold/photocraft](https://github.com/storytold/photocraft)<br><sub>PhotoCraft: An open-source photo editor written from scratch in pure Rust</sub> | 82,729 | 14,502 | Rust |
-| 15 | [unionlabs/union](https://github.com/unionlabs/union)<br><sub>The trust-minimized, zero-knowledge bridging protocol, designed for censorship resistance, extremely high security, a...</sub> | 73,692 | 3,895 | Rust |
-| 16 | [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden)<br><sub>Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs</sub> | 72,023 | 3,600 | Rust |
-| 17 | [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep)<br><sub>ripgrep recursively searches directories for a regex pattern while respecting your gitignore</sub> | 70,694 | 3,479 | Rust |
-| 18 | [LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird)<br><sub>Truly independent web browser</sub> | 70,246 | 3,377 | Rust |
-| 19 | [openinterpreter/openinterpreter](https://github.com/openinterpreter/openinterpreter)<br><sub>A coding agent for open models like Kimi K3.1 and GLM 5.3</sub> | 69,018 | 5,956 | Rust |
-| 20 | [alacritty/alacritty](https://github.com/alacritty/alacritty)<br><sub>A cross-platform, OpenGL terminal emulator.</sub> | 66,453 | 3,720 | Rust |
-| 21 | [warpdotdev/warp](https://github.com/warpdotdev/warp)<br><sub>Warp is an agentic development environment, born out of the terminal.</sub> | 66,206 | 5,817 | Rust |
-| 22 | [rust-lang/rustlings](https://github.com/rust-lang/rustlings)<br><sub>:crab: Small exercises to get you used to reading and writing Rust code!</sub> | 64,902 | 11,291 | Rust |
-| 23 | [tw93/Pake](https://github.com/tw93/Pake)<br><sub>Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux.</sub> | 64,202 | 13,104 | Rust |
-| 24 | [sharkdp/bat](https://github.com/sharkdp/bat)<br><sub>A cat(1) clone with wings.</sub> | 61,707 | 2,322 | Rust |
-| 25 | [FuelLabs/sway](https://github.com/FuelLabs/sway)<br><sub>🌴 Empowering everyone to build reliable and efficient smart contracts.</sub> | 61,315 | 5,416 | Rust |
-| 26 | [starship/starship](https://github.com/starship/starship)<br><sub>☄🌌️ The minimal, blazing-fast, and infinitely customizable prompt for any shell!</sub> | 61,109 | 2,902 | Rust |
-| 27 | [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust)<br><sub>A curated list of Rust code and resources.</sub> | 61,027 | 3,880 | Rust |
-| 28 | [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch)<br><sub>A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications.</sub> | 60,092 | 2,810 | Rust |
-| 29 | [typst/typst](https://github.com/typst/typst)<br><sub>A markup-based typesetting system that is powerful and easy to learn.</sub> | 57,663 | 1,819 | Rust |
-| 30 | [aaif-goose/goose](https://github.com/aaif-goose/goose)<br><sub>an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM</sub> | 57,265 | 6,723 | Rust |
-| 31 | [FuelLabs/fuel-core](https://github.com/FuelLabs/fuel-core)<br><sub>Rust full node implementation of the Fuel v2 protocol.</sub> | 56,723 | 2,873 | Rust |
-| 32 | [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser)<br><sub>Browser automation CLI for AI agents</sub> | 55,213 | 3,849 | Rust |
-| 33 | [lencx/ChatGPT](https://github.com/lencx/ChatGPT)<br><sub>❄️ ChatGPT Desktop Application (Mac, Windows and Linux)</sub> | 54,696 | 6,155 | Rust |
-| 34 | [herdrdev/herdr](https://github.com/herdrdev/herdr)<br><sub>the runtime your coding agents live on</sub> | 53,988 | 4,365 | Rust |
-| 35 | [astral-sh/ruff](https://github.com/astral-sh/ruff)<br><sub>An extremely fast Python linter and code formatter, written in Rust.</sub> | 51,740 | 2,845 | Rust |
-| 36 | [bevyengine/bevy](https://github.com/bevyengine/bevy)<br><sub>A refreshingly simple data-driven game engine built in Rust</sub> | 50,172 | 5,133 | Rust |
-| 37 | [storytold/craft-anything](https://github.com/storytold/craft-anything)<br><sub>Craft Anything: understand how any software works, and craft your own.</sub> | 47,616 | 9,403 | Rust |
-| 38 | [helix-editor/helix](https://github.com/helix-editor/helix)<br><sub>A post-modern modal text editor.</sub> | 47,196 | 3,981 | Rust |
-| 39 | [janhq/jan](https://github.com/janhq/jan)<br><sub>Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.</sub> | 46,355 | 3,312 | Rust |
-| 40 | [juspay/hyperswitch](https://github.com/juspay/hyperswitch)<br><sub>Open source, composable payments platform \| PCI compliant \| SaaS and Self-host options \| Enables connectivity to mult...</sub> | 45,964 | 6,707 | Rust |
-| 41 | [sharkdp/fd](https://github.com/sharkdp/fd)<br><sub>A simple, fast and user-friendly alternative to 'find'</sub> | 45,369 | 1,403 | Rust |
-| 42 | [parcel-bundler/parcel](https://github.com/parcel-bundler/parcel)<br><sub>The zero configuration build tool for the web. 📦🚀</sub> | 44,038 | 2,336 | Rust |
-| 43 | [sxyazi/yazi](https://github.com/sxyazi/yazi)<br><sub>💥 Blazing fast terminal file manager written in Rust, based on async I/O.</sub> | 43,827 | 1,089 | Rust |
-| 44 | [GyulyVGC/sniffnet](https://github.com/GyulyVGC/sniffnet)<br><sub>Comfortably monitor your network traffic 🕵️‍♂️</sub> | 43,475 | 2,032 | Rust |
-| 45 | [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman)<br><sub>The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS.</sub> | 43,006 | 4,238 | Rust |
-| 46 | [storytold/artcraft](https://github.com/storytold/artcraft)<br><sub>ArtCraft is an intentional crafting engine for artists, designers, and filmmakers</sub> | 42,923 | 6,580 | Rust |
-| 47 | [FuelLabs/fuels-rs](https://github.com/FuelLabs/fuels-rs)<br><sub>Fuel Network Rust SDK</sub> | 42,901 | 1,362 | Rust |
-| 48 | [nushell/nushell](https://github.com/nushell/nushell)<br><sub>A new type of shell</sub> | 41,268 | 2,376 | Rust |
-| 49 | [cjpais/Handy](https://github.com/cjpais/Handy)<br><sub>A free, open source, and extensible speech-to-text application that works completely offline.</sub> | 41,237 | 3,881 | Rust |
-| 50 | [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale)<br><sub>Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandbo...</sub> | 41,213 | 3,585 | Rust |
-| 51 | [ajeetdsouza/zoxide](https://github.com/ajeetdsouza/zoxide)<br><sub>A smarter cd command. Supports all major shells.</sub> | 40,965 | 1,032 | Rust |
-| 52 | [pola-rs/polars](https://github.com/pola-rs/polars)<br><sub>Extremely fast Query Engine for DataFrames, written in Rust</sub> | 40,672 | 3,286 | Rust |
-| 53 | [DioxusLabs/dioxus](https://github.com/DioxusLabs/dioxus)<br><sub>Fullstack app framework for web, desktop, and mobile.</sub> | 40,000 | 2,004 | Rust |
-| 54 | [spacedriveapp/spacedrive](https://github.com/spacedriveapp/spacedrive)<br><sub>Spacedrive is an open source cross-platform file explorer, powered by a virtual distributed filesystem written in Rust.</sub> | 39,674 | 1,390 | Rust |
-| 55 | [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)<br><sub>Hundreds of models & providers. One command to find what runs on your hardware.</sub> | 39,557 | 2,571 | Rust |
-| 56 | [lapce/lapce](https://github.com/lapce/lapce)<br><sub>Lightning-fast and Powerful Code Editor written in Rust</sub> | 39,157 | 1,370 | Rust |
-| 57 | [servo/servo](https://github.com/servo/servo)<br><sub>Servo aims to empower developers with a lightweight, high-performance alternative for embedding web technologies in a...</sub> | 38,736 | 3,945 | Rust |
-| 58 | [h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura)<br><sub>The headless browser for AI agents and web scraping</sub> | 38,702 | 3,112 | Rust |
-| 59 | [firecracker-microvm/firecracker](https://github.com/firecracker-microvm/firecracker)<br><sub>Secure and fast microVMs for serverless computing.</sub> | 38,328 | 2,797 | Rust |
-| 60 | [block/buzz](https://github.com/block/buzz)<br><sub>A hive mind communication platform</sub> | 37,898 | 4,967 | Rust |
-| 61 | [pnpm/pnpm](https://github.com/pnpm/pnpm)<br><sub>Fast, disk space efficient package manager</sub> | 37,216 | 2,021 | Rust |
-| 62 | [casey/just](https://github.com/casey/just)<br><sub>🤖 Just a command runner</sub> | 36,985 | 1,027 | Rust |
-| 63 | [rustfs/rustfs](https://github.com/rustfs/rustfs)<br><sub>RustFS is an open-source, S3-compatible high-performance object storage system supporting migration and coexistence w...</sub> | 36,851 | 1,727 | Rust |
-| 64 | [jdx/mise](https://github.com/jdx/mise)<br><sub>dev tools, env vars, task runner</sub> | 36,754 | 1,563 | Rust |
-| 65 | [zellij-org/zellij](https://github.com/zellij-org/zellij)<br><sub>A terminal workspace with batteries included</sub> | 36,454 | 1,596 | Rust |
-| 66 | [qdrant/qdrant](https://github.com/qdrant/qdrant)<br><sub>Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI. Also...</sub> | 35,864 | 2,872 | Rust |
-| 67 | [lbjlaq/Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager)<br><sub>Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Buil...</sub> | 34,792 | 3,644 | Rust |
-| 68 | [fish-shell/fish-shell](https://github.com/fish-shell/fish-shell)<br><sub>The user-friendly command line shell.</sub> | 34,609 | 2,437 | Rust |
-| 69 | [xai-org/x-algorithm](https://github.com/xai-org/x-algorithm)<br><sub>Algorithm powering the For You feed on X</sub> | 34,490 | 5,550 | Rust |
-| 70 | [swc-project/swc](https://github.com/swc-project/swc)<br><sub>Rust-based platform for the Web</sub> | 34,225 | 1,665 | Rust |
-| 71 | [TabbyML/tabby](https://github.com/TabbyML/tabby)<br><sub>Self-hosted AI coding assistant</sub> | 33,942 | 1,802 | Rust |
-| 72 | [tokio-rs/tokio](https://github.com/tokio-rs/tokio)<br><sub>A runtime for writing reliable asynchronous applications with Rust. Provides I/O, networking, scheduling, timers, ...</sub> | 33,891 | 3,739 | Rust |
-| 73 | [trycua/cua](https://github.com/trycua/cua)<br><sub>Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and dat...</sub> | 33,834 | 2,551 | Rust |
-| 74 | [zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw)<br><sub>Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, any platform — deploy anywhere, swap...</sub> | 33,668 | 5,066 | Rust |
+| 1 | [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code)<br><sub>An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human i...</sub> | 194,662 | 106,900 | Rust |
+| 2 | [farion1231/cc-switch](https://github.com/farion1231/cc-switch)<br><sub>A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only offici...</sub> | 159,087 | 10,383 | Rust |
+| 3 | [openai/codex](https://github.com/openai/codex)<br><sub>Lightweight coding agent that runs in your terminal</sub> | 137,274 | 21,742 | Rust |
+| 4 | [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk)<br><sub>An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.</sub> | 133,095 | 21,679 | Rust |
+| 5 | [rust-lang/rust](https://github.com/rust-lang/rust)<br><sub>Empowering everyone to build reliable and efficient software.</sub> | 122,611 | 16,634 | Rust |
+| 6 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable)<br><sub>The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI s...</sub> | 121,690 | 7,346 | Rust |
+| 7 | [tauri-apps/tauri](https://github.com/tauri-apps/tauri)<br><sub>Build smaller, faster, and more secure desktop and mobile applications with a web frontend.</sub> | 113,517 | 4,266 | Rust |
+| 8 | [denoland/deno](https://github.com/denoland/deno)<br><sub>A modern runtime for JavaScript and TypeScript.</sub> | 109,132 | 6,723 | Rust |
+| 9 | [ruvnet/RuView](https://github.com/ruvnet/RuView)<br><sub>π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detect...</sub> | 106,013 | 13,857 | Rust |
+| 10 | [oven-sh/bun](https://github.com/oven-sh/bun)<br><sub>Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one</sub> | 97,221 | 5,238 | Rust |
+| 11 | [zed-industries/zed](https://github.com/zed-industries/zed)<br><sub>Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-...</sub> | 96,350 | 11,994 | Rust |
+| 12 | [astral-sh/uv](https://github.com/astral-sh/uv)<br><sub>An extremely fast Python package and project manager, written in Rust.</sub> | 92,970 | 4,019 | Rust |
+| 13 | [rtk-ai/rtk](https://github.com/rtk-ai/rtk)<br><sub>CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies</sub> | 88,733 | 5,725 | Rust |
+| 14 | [storytold/photocraft](https://github.com/storytold/photocraft)<br><sub>PhotoCraft: An open-source photo editor written from scratch in pure Rust</sub> | 82,897 | 14,523 | Rust |
+| 15 | [unionlabs/union](https://github.com/unionlabs/union)<br><sub>The trust-minimized, zero-knowledge bridging protocol, designed for censorship resistance, extremely high security, a...</sub> | 73,692 | 3,896 | Rust |
+| 16 | [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden)<br><sub>Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs</sub> | 72,084 | 3,607 | Rust |
+| 17 | [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep)<br><sub>ripgrep recursively searches directories for a regex pattern while respecting your gitignore</sub> | 70,742 | 3,484 | Rust |
+| 18 | [LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird)<br><sub>Truly independent web browser</sub> | 70,320 | 3,381 | Rust |
+| 19 | [openinterpreter/openinterpreter](https://github.com/openinterpreter/openinterpreter)<br><sub>A coding agent for open models like Kimi K3.1 and GLM 5.3</sub> | 69,023 | 5,957 | Rust |
+| 20 | [alacritty/alacritty](https://github.com/alacritty/alacritty)<br><sub>A cross-platform, OpenGL terminal emulator.</sub> | 66,475 | 3,721 | Rust |
+| 21 | [warpdotdev/warp](https://github.com/warpdotdev/warp)<br><sub>Warp is an agentic development environment, born out of the terminal.</sub> | 66,215 | 5,818 | Rust |
+| 22 | [rust-lang/rustlings](https://github.com/rust-lang/rustlings)<br><sub>:crab: Small exercises to get you used to reading and writing Rust code!</sub> | 64,918 | 11,297 | Rust |
+| 23 | [tw93/Pake](https://github.com/tw93/Pake)<br><sub>Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux.</sub> | 64,221 | 13,113 | Rust |
+| 24 | [sharkdp/bat](https://github.com/sharkdp/bat)<br><sub>A cat(1) clone with wings.</sub> | 61,753 | 2,334 | Rust |
+| 25 | [FuelLabs/sway](https://github.com/FuelLabs/sway)<br><sub>🌴 Empowering everyone to build reliable and efficient smart contracts.</sub> | 61,312 | 5,416 | Rust |
+| 26 | [starship/starship](https://github.com/starship/starship)<br><sub>☄🌌️ The minimal, blazing-fast, and infinitely customizable prompt for any shell!</sub> | 61,144 | 2,898 | Rust |
+| 27 | [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust)<br><sub>A curated list of Rust code and resources.</sub> | 61,066 | 3,890 | Rust |
+| 28 | [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch)<br><sub>A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications.</sub> | 60,107 | 2,812 | Rust |
+| 29 | [typst/typst](https://github.com/typst/typst)<br><sub>A markup-based typesetting system that is powerful and easy to learn.</sub> | 57,699 | 1,820 | Rust |
+| 30 | [aaif-goose/goose](https://github.com/aaif-goose/goose)<br><sub>an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM</sub> | 57,288 | 6,725 | Rust |
+| 31 | [FuelLabs/fuel-core](https://github.com/FuelLabs/fuel-core)<br><sub>Rust full node implementation of the Fuel v2 protocol.</sub> | 56,720 | 2,873 | Rust |
+| 32 | [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser)<br><sub>Browser automation CLI for AI agents</sub> | 55,390 | 3,863 | Rust |
+| 33 | [lencx/ChatGPT](https://github.com/lencx/ChatGPT)<br><sub>❄️ ChatGPT Desktop Application (Mac, Windows and Linux)</sub> | 54,697 | 6,154 | Rust |
+| 34 | [herdrdev/herdr](https://github.com/herdrdev/herdr)<br><sub>the runtime your coding agents live on</sub> | 54,142 | 4,375 | Rust |
+| 35 | [astral-sh/ruff](https://github.com/astral-sh/ruff)<br><sub>An extremely fast Python linter and code formatter, written in Rust.</sub> | 51,773 | 2,848 | Rust |
+| 36 | [bevyengine/bevy](https://github.com/bevyengine/bevy)<br><sub>A refreshingly simple data-driven game engine built in Rust</sub> | 50,193 | 5,140 | Rust |
+| 37 | [storytold/craft-anything](https://github.com/storytold/craft-anything)<br><sub>Craft Anything: understand how any software works, and craft your own.</sub> | 48,235 | 9,534 | Rust |
+| 38 | [helix-editor/helix](https://github.com/helix-editor/helix)<br><sub>A post-modern modal text editor.</sub> | 47,226 | 3,986 | Rust |
+| 39 | [janhq/jan](https://github.com/janhq/jan)<br><sub>Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.</sub> | 46,389 | 3,318 | Rust |
+| 40 | [juspay/hyperswitch](https://github.com/juspay/hyperswitch)<br><sub>Open source, composable payments platform \| PCI compliant \| SaaS and Self-host options \| Enables connectivity to mult...</sub> | 45,966 | 6,705 | Rust |
+| 41 | [sharkdp/fd](https://github.com/sharkdp/fd)<br><sub>A simple, fast and user-friendly alternative to 'find'</sub> | 45,395 | 1,407 | Rust |
+| 42 | [parcel-bundler/parcel](https://github.com/parcel-bundler/parcel)<br><sub>The zero configuration build tool for the web. 📦🚀</sub> | 44,039 | 2,336 | Rust |
+| 43 | [sxyazi/yazi](https://github.com/sxyazi/yazi)<br><sub>💥 Blazing fast terminal file manager written in Rust, based on async I/O.</sub> | 43,855 | 1,086 | Rust |
+| 44 | [GyulyVGC/sniffnet](https://github.com/GyulyVGC/sniffnet)<br><sub>Comfortably monitor your network traffic 🕵️‍♂️</sub> | 43,492 | 2,032 | Rust |
+| 45 | [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman)<br><sub>The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS.</sub> | 43,024 | 4,241 | Rust |
+| 46 | [storytold/artcraft](https://github.com/storytold/artcraft)<br><sub>ArtCraft is an intentional crafting engine for artists, designers, and filmmakers</sub> | 42,998 | 6,585 | Rust |
+| 47 | [FuelLabs/fuels-rs](https://github.com/FuelLabs/fuels-rs)<br><sub>Fuel Network Rust SDK</sub> | 42,898 | 1,362 | Rust |
+| 48 | [cjpais/Handy](https://github.com/cjpais/Handy)<br><sub>A free, open source, and extensible speech-to-text application that works completely offline.</sub> | 41,347 | 3,896 | Rust |
+| 49 | [nushell/nushell](https://github.com/nushell/nushell)<br><sub>A new type of shell</sub> | 41,293 | 2,377 | Rust |
+| 50 | [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale)<br><sub>Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandbo...</sub> | 41,212 | 3,585 | Rust |
+| 51 | [ajeetdsouza/zoxide](https://github.com/ajeetdsouza/zoxide)<br><sub>A smarter cd command. Supports all major shells.</sub> | 41,000 | 1,040 | Rust |
+| 52 | [pola-rs/polars](https://github.com/pola-rs/polars)<br><sub>Extremely fast Query Engine for DataFrames, written in Rust</sub> | 40,702 | 3,286 | Rust |
+| 53 | [DioxusLabs/dioxus](https://github.com/DioxusLabs/dioxus)<br><sub>Fullstack app framework for web, desktop, and mobile.</sub> | 40,017 | 2,007 | Rust |
+| 54 | [spacedriveapp/spacedrive](https://github.com/spacedriveapp/spacedrive)<br><sub>Spacedrive is an open source cross-platform file explorer, powered by a virtual distributed filesystem written in Rust.</sub> | 39,684 | 1,387 | Rust |
+| 55 | [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)<br><sub>Hundreds of models & providers. One command to find what runs on your hardware.</sub> | 39,589 | 2,573 | Rust |
+| 56 | [lapce/lapce](https://github.com/lapce/lapce)<br><sub>Lightning-fast and Powerful Code Editor written in Rust</sub> | 39,163 | 1,370 | Rust |
+| 57 | [h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura)<br><sub>The headless browser for AI agents and web scraping</sub> | 38,814 | 3,125 | Rust |
+| 58 | [servo/servo](https://github.com/servo/servo)<br><sub>Servo aims to empower developers with a lightweight, high-performance alternative for embedding web technologies in a...</sub> | 38,748 | 3,949 | Rust |
+| 59 | [firecracker-microvm/firecracker](https://github.com/firecracker-microvm/firecracker)<br><sub>Secure and fast microVMs for serverless computing.</sub> | 38,348 | 2,802 | Rust |
+| 60 | [block/buzz](https://github.com/block/buzz)<br><sub>A hive mind communication platform</sub> | 37,910 | 4,965 | Rust |
+| 61 | [pnpm/pnpm](https://github.com/pnpm/pnpm)<br><sub>Fast, disk space efficient package manager</sub> | 37,216 | 2,022 | Rust |
+| 62 | [casey/just](https://github.com/casey/just)<br><sub>🤖 Just a command runner</sub> | 36,999 | 1,019 | Rust |
+| 63 | [rustfs/rustfs](https://github.com/rustfs/rustfs)<br><sub>RustFS is an open-source, S3-compatible high-performance object storage system supporting migration and coexistence w...</sub> | 36,892 | 1,728 | Rust |
+| 64 | [jdx/mise](https://github.com/jdx/mise)<br><sub>dev tools, env vars, task runner</sub> | 36,778 | 1,566 | Rust |
+| 65 | [zellij-org/zellij](https://github.com/zellij-org/zellij)<br><sub>A terminal workspace with batteries included</sub> | 36,484 | 1,598 | Rust |
+| 66 | [qdrant/qdrant](https://github.com/qdrant/qdrant)<br><sub>Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI. Also...</sub> | 35,879 | 2,878 | Rust |
+| 67 | [lbjlaq/Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager)<br><sub>Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Buil...</sub> | 34,886 | 3,655 | Rust |
+| 68 | [fish-shell/fish-shell](https://github.com/fish-shell/fish-shell)<br><sub>The user-friendly command line shell.</sub> | 34,635 | 2,440 | Rust |
+| 69 | [xai-org/x-algorithm](https://github.com/xai-org/x-algorithm)<br><sub>Algorithm powering the For You feed on X</sub> | 34,550 | 5,556 | Rust |
+| 70 | [swc-project/swc](https://github.com/swc-project/swc)<br><sub>Rust-based platform for the Web</sub> | 34,224 | 1,661 | Rust |
+| 71 | [trycua/cua](https://github.com/trycua/cua)<br><sub>Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and dat...</sub> | 34,116 | 2,566 | Rust |
+| 72 | [TabbyML/tabby](https://github.com/TabbyML/tabby)<br><sub>Self-hosted AI coding assistant</sub> | 33,944 | 1,802 | Rust |
+| 73 | [tokio-rs/tokio](https://github.com/tokio-rs/tokio)<br><sub>A runtime for writing reliable asynchronous applications with Rust. Provides I/O, networking, scheduling, timers, ...</sub> | 33,916 | 3,753 | Rust |
+| 74 | [zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw)<br><sub>Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, any platform — deploy anywhere, swap...</sub> | 33,678 | 5,068 | Rust |
 | 75 | [google/comprehensive-rust](https://github.com/google/comprehensive-rust)<br><sub>This is the Rust course used by the Android team at Google. It provides you the material to quickly teach Rust.</sub> | 33,593 | 2,107 | Rust |
-| 76 | [BigPizzaV3/CodexPlusPlus](https://github.com/BigPizzaV3/CodexPlusPlus)<br><sub>An enhanced tool for CodexApp, striving to make Codex better to use and more comfortable 一个CodexApp的增强工具，努力让Codex和其他...</sub> | 33,500 | 2,198 | Rust |
-| 77 | [surrealdb/surrealdb](https://github.com/surrealdb/surrealdb)<br><sub>A scalable, distributed, collaborative, document-graph database, for the realtime web</sub> | 33,389 | 1,421 | Rust |
-| 78 | [Zackriya-Solutions/meetily](https://github.com/Zackriya-Solutions/meetily)<br><sub>Privacy-first AI meeting note taker for Windows, macOS and Linux. Free, open source (MIT). On-device Whisper/Parakeet...</sub> | 33,237 | 3,703 | Rust |
-| 79 | [ankitects/anki](https://github.com/ankitects/anki)<br><sub>Anki is a smart spaced repetition flashcard program</sub> | 33,197 | 3,474 | Rust |
-| 80 | [dandavison/delta](https://github.com/dandavison/delta)<br><sub>A syntax-highlighting interface for git, diff, blame, and grep/ripgrep</sub> | 33,021 | 780 | Rust |
-| 81 | [yewstack/yew](https://github.com/yewstack/yew)<br><sub>Rust / Wasm framework for creating reliable and efficient web applications</sub> | 32,873 | 1,450 | Rust |
-| 82 | [atuinsh/atuin](https://github.com/atuinsh/atuin)<br><sub>✨ Shell history and AI agent sessions, searchable, resumable and synced across machines</sub> | 32,817 | 1,075 | Rust |
-| 83 | [jj-vcs/jj](https://github.com/jj-vcs/jj)<br><sub>A Git-compatible VCS that is both simple and powerful</sub> | 32,733 | 1,313 | Rust |
-| 84 | [emilk/egui](https://github.com/emilk/egui)<br><sub>egui: an easy-to-use immediate mode GUI in Rust that runs on both web and native</sub> | 32,619 | 2,468 | Rust |
-| 85 | [googleworkspace/cli](https://github.com/googleworkspace/cli)<br><sub>Community CLI for Google Workspace APIs.</sub> | 32,616 | 2,028 | Rust |
-| 86 | [t8y2/dbx](https://github.com/t8y2/dbx)<br><sub>lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, D...</sub> | 32,258 | 2,957 | Rust |
-| 87 | [iced-rs/iced](https://github.com/iced-rs/iced)<br><sub>A cross-platform GUI library for Rust, inspired by Elm</sub> | 32,192 | 1,765 | Rust |
-| 88 | [nautechsystems/nautilus_trader](https://github.com/nautechsystems/nautilus_trader)<br><sub>Production-grade Rust-native trading engine with deterministic event-driven architecture</sub> | 32,012 | 4,404 | Rust |
-| 89 | [linera-io/linera-protocol](https://github.com/linera-io/linera-protocol)<br><sub>Main repository for the Linera protocol</sub> | 31,994 | 2,406 | Rust |
-| 90 | [influxdata/influxdb](https://github.com/influxdata/influxdb)<br><sub>Scalable datastore for metrics, events, and real-time analytics</sub> | 31,842 | 3,767 | Rust |
-| 91 | [vercel/turborepo](https://github.com/vercel/turborepo)<br><sub>The build system for coding agents.</sub> | 31,414 | 2,512 | Rust |
-| 92 | [sunface/rust-course](https://github.com/sunface/rust-course)<br><sub>什么？你敢放心的把后背交给 AI? 我赌你不敢，那就来学学 AI 时代最酷、最安全、最快的语言吧。本书拥有全面且深入的讲解、生动贴切的示例、德芙般丝滑的内容，这可能是目前最用心的 Rust 中文学习教程 / Book</sub> | 31,168 | 2,601 | Rust |
-| 93 | [chroma-core/chroma](https://github.com/chroma-core/chroma)<br><sub>Search infrastructure for AI</sub> | 29,823 | 2,643 | Rust |
-| 94 | [wezterm/wezterm](https://github.com/wezterm/wezterm)<br><sub>A GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust</sub> | 29,784 | 1,940 | Rust |
-| 95 | [sharkdp/hyperfine](https://github.com/sharkdp/hyperfine)<br><sub>A command-line benchmarking tool</sub> | 29,439 | 705 | Rust |
-| 96 | [niri-wm/niri](https://github.com/niri-wm/niri)<br><sub>A scrollable-tiling Wayland compositor.</sub> | 29,372 | 1,333 | Rust |
-| 97 | [BloopAI/vibe-kanban](https://github.com/BloopAI/vibe-kanban)<br><sub>Get 10X more out of Claude Code, Codex or any coding agent</sub> | 28,893 | 3,073 | Rust |
-| 98 | [cloudflare/pingora](https://github.com/cloudflare/pingora)<br><sub>A library for building fast, reliable and evolvable network services.</sub> | 28,250 | 1,856 | Rust |
-| 99 | [tokio-rs/axum](https://github.com/tokio-rs/axum)<br><sub>HTTP routing and request-handling library for Rust that focuses on ergonomics and modularity</sub> | 28,116 | 1,584 | Rust |
-| 100 | [GraphiteEditor/Graphite](https://github.com/GraphiteEditor/Graphite)<br><sub>Community-built comprehensive 2D content creation appplication for graphic design, digital art, and interactive real-...</sub> | 28,103 | 1,346 | Rust |
+| 76 | [BigPizzaV3/CodexPlusPlus](https://github.com/BigPizzaV3/CodexPlusPlus)<br><sub>An enhanced tool for CodexApp, striving to make Codex better to use and more comfortable 一个CodexApp的增强工具，努力让Codex和其他...</sub> | 33,513 | 2,195 | Rust |
+| 77 | [surrealdb/surrealdb](https://github.com/surrealdb/surrealdb)<br><sub>A scalable, distributed, collaborative, document-graph database, for the realtime web</sub> | 33,399 | 1,421 | Rust |
+| 78 | [Zackriya-Solutions/meetily](https://github.com/Zackriya-Solutions/meetily)<br><sub>Privacy-first AI meeting note taker for Windows, macOS and Linux. Free, open source (MIT). On-device Whisper/Parakeet...</sub> | 33,266 | 3,717 | Rust |
+| 79 | [ankitects/anki](https://github.com/ankitects/anki)<br><sub>Anki is a smart spaced repetition flashcard program</sub> | 33,231 | 3,477 | Rust |
+| 80 | [dandavison/delta](https://github.com/dandavison/delta)<br><sub>A syntax-highlighting interface for git, diff, blame, and grep/ripgrep</sub> | 33,045 | 775 | Rust |
+| 81 | [yewstack/yew](https://github.com/yewstack/yew)<br><sub>Rust / Wasm framework for creating reliable and efficient web applications</sub> | 32,874 | 1,451 | Rust |
+| 82 | [atuinsh/atuin](https://github.com/atuinsh/atuin)<br><sub>✨ Shell history and AI agent sessions, searchable, resumable and synced across machines</sub> | 32,850 | 1,078 | Rust |
+| 83 | [jj-vcs/jj](https://github.com/jj-vcs/jj)<br><sub>A Git-compatible VCS that is both simple and powerful</sub> | 32,745 | 1,318 | Rust |
+| 84 | [emilk/egui](https://github.com/emilk/egui)<br><sub>egui: an easy-to-use immediate mode GUI in Rust that runs on both web and native</sub> | 32,638 | 2,475 | Rust |
+| 85 | [googleworkspace/cli](https://github.com/googleworkspace/cli)<br><sub>Community CLI for Google Workspace APIs.</sub> | 32,630 | 2,028 | Rust |
+| 86 | [t8y2/dbx](https://github.com/t8y2/dbx)<br><sub>lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, D...</sub> | 32,384 | 2,967 | Rust |
+| 87 | [iced-rs/iced](https://github.com/iced-rs/iced)<br><sub>A cross-platform GUI library for Rust, inspired by Elm</sub> | 32,205 | 1,765 | Rust |
+| 88 | [nautechsystems/nautilus_trader](https://github.com/nautechsystems/nautilus_trader)<br><sub>Production-grade Rust-native trading engine with deterministic event-driven architecture</sub> | 32,035 | 4,413 | Rust |
+| 89 | [linera-io/linera-protocol](https://github.com/linera-io/linera-protocol)<br><sub>Main repository for the Linera protocol</sub> | 31,992 | 2,407 | Rust |
+| 90 | [influxdata/influxdb](https://github.com/influxdata/influxdb)<br><sub>Scalable datastore for metrics, events, and real-time analytics</sub> | 31,847 | 3,769 | Rust |
+| 91 | [vercel/turborepo](https://github.com/vercel/turborepo)<br><sub>The build system for coding agents.</sub> | 31,417 | 2,511 | Rust |
+| 92 | [sunface/rust-course](https://github.com/sunface/rust-course)<br><sub>什么？你敢放心的把后背交给 AI? 我赌你不敢，那就来学学 AI 时代最酷、最安全、最快的语言吧。本书拥有全面且深入的讲解、生动贴切的示例、德芙般丝滑的内容，这可能是目前最用心的 Rust 中文学习教程 / Book</sub> | 31,173 | 2,600 | Rust |
+| 93 | [chroma-core/chroma](https://github.com/chroma-core/chroma)<br><sub>Search infrastructure for AI</sub> | 29,829 | 2,647 | Rust |
+| 94 | [wezterm/wezterm](https://github.com/wezterm/wezterm)<br><sub>A GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust</sub> | 29,799 | 1,941 | Rust |
+| 95 | [sharkdp/hyperfine](https://github.com/sharkdp/hyperfine)<br><sub>A command-line benchmarking tool</sub> | 29,456 | 697 | Rust |
+| 96 | [niri-wm/niri](https://github.com/niri-wm/niri)<br><sub>A scrollable-tiling Wayland compositor.</sub> | 29,392 | 1,338 | Rust |
+| 97 | [BloopAI/vibe-kanban](https://github.com/BloopAI/vibe-kanban)<br><sub>Get 10X more out of Claude Code, Codex or any coding agent</sub> | 28,910 | 3,075 | Rust |
+| 98 | [cloudflare/pingora](https://github.com/cloudflare/pingora)<br><sub>A library for building fast, reliable and evolvable network services.</sub> | 28,280 | 1,857 | Rust |
+| 99 | [tokio-rs/axum](https://github.com/tokio-rs/axum)<br><sub>HTTP routing and request-handling library for Rust that focuses on ergonomics and modularity</sub> | 28,149 | 1,585 | Rust |
+| 100 | [GraphiteEditor/Graphite](https://github.com/GraphiteEditor/Graphite)<br><sub>Community-built comprehensive 2D content creation appplication for graphic design, digital art, and interactive real-...</sub> | 28,120 | 1,348 | Rust |
